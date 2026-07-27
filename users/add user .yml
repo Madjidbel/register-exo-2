@@ -1,0 +1,23 @@
+info:
+  name: "add user "
+  type: http
+
+http:
+  method: POST
+  url: http://localhost:3000/register
+  body:
+    type: json
+    data: |-
+      {
+        "name":"maklj",
+        "email":"masdzssd@gmail.com",
+        "age":1,
+        "password": "dmsjkjkdsds"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
